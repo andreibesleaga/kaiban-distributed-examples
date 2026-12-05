@@ -79,6 +79,26 @@ where Kaiban Distributed is meant to live:
 >
 > Check the original repo [Kaiban Distributed](https://github.com/andreibesleaga/kaiban-distributed) for React Board Viewer with HITL, observability and more. The React Board is a more powerful front-end that hooks into the system for advanced visualization of the workflow than this repo simple HTML/JavaScript `viewer`.
 
+## Use cases by field
+
+What the runtime is for beyond these demos: the runtime repository has a guide with 37 examples for
+new and existing systems, cost arithmetic, limits and a dated comparison with neighbouring projects:
+[docs/USE-CASES.md](https://github.com/andreibesleaga/kaiban-distributed/blob/main/docs/USE-CASES.md).
+The four examples here are the starting points it points to.
+
+| Field | Examples (R = runs today, B = blueprint you build) | Start from, in this repository |
+|---|---|---|
+| Enterprise | Support surge triage (B) · invoice intake with a compliance check before the ERP (B) · financial audit swarm on Kafka (B) · two companies joined over A2A (B) | [trip-planning](trip-planning/) for a sequence with a human decision |
+| Startups and small teams | Answers from your own documents (R), extended to a help desk with approvals (B) · research digest (B) | [rag-knowledge-base](rag-knowledge-base/) |
+| Research and R&D | Literature review (B) · comparing models role by role (B) · release notes to announcements (R) | [social-media-team](social-media-team/) for parallel writers and a join |
+| Learning and teaching | A first distributed agent system, five short files (R) · a classroom swarm on small local models (B) | [resume-creation](resume-creation/), [DEPLOYMENT.md](DEPLOYMENT.md) section 9 |
+| Government and public sector | Applications where agents prepare and the officer decides (B) · everything inside your own network on your own models (B) | [trip-planning](trip-planning/), [DEPLOYMENT.md](DEPLOYMENT.md) |
+| Open source | A triage desk for maintainers (B) · release announcements (R) | [social-media-team](social-media-team/) |
+| Planet, health, people | Early-warning bulletin desk (B) · sustainability data collection and checking (B) · imaging follow-up review for research and education (B) · non-profit helpline (B) | [trip-planning](trip-planning/) |
+
+A blueprint is a system you build from tested parts of the library; none is a shipped product.
+Limits to plan for: at-least-once delivery, one active orchestrator per workflow, Redis always needed.
+
 ## Emergency STOP ALL
 
 One command kills every running model call, task and workflow of a stack. It needs the
